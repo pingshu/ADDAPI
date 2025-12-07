@@ -1,0 +1,12 @@
+mfa.gov.ua#mfa.gov.ua
+saas.sin.fan#saas.sin.fan
+store.ubi.com#store.ubi.com
+cf.130519.xyz#cf.130519.xyz
+cf.008500.xyz#cf.008500.xyz
+cf.090227.xyz#cf.090227.xyz
+cf.tencentapp.cn#cf.tencentapp.cn
+cf.877774.xyz#cf.877774.xyz
+nrtcfdns.zone.id#nrtcfdns.zone.id
+cdns.doon.eu.org#cdns.doon.eu.org
+sub.danfeng.eu.org#sub.danfeng.eu.org
+cf.zhetengsha.eu.org#cf.zhetengsha.eu.org
